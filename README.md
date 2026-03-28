@@ -15,4 +15,9 @@ Shared memory repo untuk setup multi-agent OpenClaw.
 - `tasks/` → pelajaran dan fokus aktif
 - `systems/` → dokumentasi teknis
 - `memory/` → daily logs
-- `scripts/` → utilitas sync
+- `scripts/` → utilitas sync dan workspace linking
+
+## Available Scripts
+- `scripts/sync.sh` → pull perubahan terbaru dari repo
+- `scripts/setup-workspace.sh` → hubungkan workspace ke shared memory repo
+- `scripts/full-sync.sh` → pull + relink workspace
